@@ -641,7 +641,7 @@ class MarianMTBackend(TranslationBackend):
     # Helsinki-NLP model naming convention: opus-mt-{src}-{tgt}
     _MODEL_OVERRIDES: Dict[Tuple[str, str], str] = {
         # Japanese → English uses the "big" model for better quality
-        ("ja", "en"): "Helsinki-NLP/opus-mt-tc-big-ja-en",
+        ("ja", "en"): "Helsinki-NLP/opus-mt-ja-en",
     }
 
     def __init__(
